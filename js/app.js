@@ -147,7 +147,7 @@ const appWeatherCity = event => {
 }
 
 const showApplicationHistoryAndStates = () => {
-    expiredLicenceApiKey()
+    isExpiredLicenceApiKey()
         ? alert('Alerta! A chave da API está Expirada, os dados do formulário serão estáticos')
         : showCreditsRequest() 
     
